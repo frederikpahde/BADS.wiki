@@ -3,3 +3,6 @@ Welcome to the BADS wiki!
 Feature Selection mit caret: http://machinelearningmastery.com/feature-selection-with-the-caret-r-package/
 
 Outlier: http://www.rdatamining.com/examples/outlier-detection
+Outlier: https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0ahUKEwiB48O2y87JAhXEXA8KHUb_DmMQFgg9MAM&url=https%3A%2F%2Fcran.r-project.org%2Fweb%2Fpackages%2Foutliers%2Foutliers.pdf&usg=AFQjCNH6WDzmo5qGYxApfEF7-NitjXBGpg&sig2=Y_OD-MVzEJ9EvbzG_7L4KQ
+
+
