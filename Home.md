@@ -9,4 +9,6 @@ Outlier: https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&
 Outlier: http://www.dbs.ifi.lmu.de/~zimek/publications/KDD2010/kdd10-outlier-tutorial.pdf
 (Lecture slides about outliers (detection) LMU
 
+Good ideas for outlier handling: https://www.quora.com/What-are-methods-to-make-a-predictive-model-more-robust-to-outliers
+
 
