@@ -11,4 +11,6 @@ Outlier: http://www.dbs.ifi.lmu.de/~zimek/publications/KDD2010/kdd10-outlier-tut
 
 Good ideas for outlier handling: https://www.quora.com/What-are-methods-to-make-a-predictive-model-more-robust-to-outliers
 
+Explore data (do artificial outliers exist?): the variables REV_MEAN and TOTMRC_MEAN have minimum values < 0 which seems to be impossible as they represent revenues/charges (might be measurement errors or so, but we interpreted them as repayments to the customer -> therefore negative values can be possible -> treated as natural outliers; to evaluate that for sure branch or deeper data knowledge would be necessary)
+
 
