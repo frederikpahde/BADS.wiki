@@ -13,4 +13,8 @@ Good ideas for outlier handling: https://www.quora.com/What-are-methods-to-make-
 
 Explore data (do artificial outliers exist?): the variables REV_MEAN and TOTMRC_MEAN have minimum values < 0 which seems to be impossible as they represent revenues/charges (might be measurement errors or so, but we interpreted them as repayments to the customer -> therefore negative values can be possible -> treated as natural outliers; to evaluate that for sure branch or deeper data knowledge would be necessary)
 
+Good package for the multivariate outlier detection: https://cran.r-project.org/web/packages/CORElearn/CORElearn.pdf
+(see Random Forest Outlier Detection method rfOutliers)
+
+
 
